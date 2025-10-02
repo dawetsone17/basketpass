@@ -1,0 +1,58 @@
+{
+  "settings": {
+    "gateName": "Hala Šestajovice",
+    "clubName": "Basketball Újezd nad Lesy",
+    "visitWindowMinutesBefore": 30,
+    "visitWindowMinutesAfter": 30,
+    "timezone": "Europe/Prague"
+  },
+
+  "matches": {
+    "2025_09_30_U15_WIZ_ABC": {
+      "home": "Basketball Újezd nad Lesy U15",
+      "away": "Hosté",
+      "startTs": 1759336800000,
+      "endTs": 1759344000000,
+      "venue": "Hala Šestajovice",
+      "league": "U15",
+      "note": ""
+    }
+  },
+
+  "matchesByDate": {
+    "20251001": {
+      "2025_10_01_U15_WIZ_ABC": true
+    }
+  },
+
+  "cards": {
+    "04A1B2C3D4": {
+      "ownerName": "Jan Novák",
+      "active": true,
+      "totalVisits": 12,
+      "lastVisit": 1738234312000,
+      "visited": {
+        "2025_10_01_U15_WIZ_ABC": 1738234312000
+      }
+    }
+  },
+
+  "visits": {
+    "2025_10_01_U15_WIZ_ABC": {
+      "users": {
+        "04A1B2C3D4": { "ts": 1738234312000, "gate": "Hala Šestajovice" }
+      }
+    }
+  },
+
+  "events": {
+    "20251001": {
+      "-NvX123": {
+        "uid": "04A1B2C3D4",
+        "matchId": "2025_10_01_U15_WIZ_ABC",
+        "ts": 1738234312000,
+        "gate": "Hala Šestajovice"
+      }
+    }
+  }
+}
